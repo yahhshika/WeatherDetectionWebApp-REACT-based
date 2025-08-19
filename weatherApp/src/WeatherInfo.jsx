@@ -11,7 +11,7 @@ export default function WeatherInfo({updateWeatherInfo}){
 
    
     
-    let APIkey = "32904ea2f5814e625f5551f809cad391";
+    let APIkey = "your api";
     let[city, setCity] = useState("");
     let[isError, setError] = useState(false);
     // let[coordinates, setCordinates] = useState({lat:28.6517178, lon:77.2219388});
