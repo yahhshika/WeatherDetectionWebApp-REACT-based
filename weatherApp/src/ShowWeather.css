@@ -1,0 +1,8 @@
+.outerCover{
+    text-align: center;
+    display: flex;
+    justify-content: center;
+}
+.outerCover > * {
+  flex-shrink: 0;
+}
